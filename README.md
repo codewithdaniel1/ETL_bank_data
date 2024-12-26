@@ -73,3 +73,5 @@ Execute the code using the command:
 ```bash
 python src/main.py
 ```
+
+The [main script](src/main.py) combines five archived bank lists before loading the resulting table into SQLite.
