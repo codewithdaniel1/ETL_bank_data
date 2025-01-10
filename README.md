@@ -68,7 +68,7 @@ Download the required exchange rate file using the terminal command:
 wget https://cf-courses-data.s3.us.cloud-object-storage.appdomain.cloud/IBMSkillsNetwork-PY0221EN-Coursera/labs/v2/exchange_rate.csv
 ```
 
-Execute the code using the command:
+From the repository root, run the command below. The script reads `exchange_rate.csv` and writes `Combined_banks_data.csv`, `Banks.db`, and `code_log.txt` in that directory.
 
 ```bash
 python src/main.py
